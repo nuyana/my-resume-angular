@@ -1,0 +1,38 @@
+<section class="page-section home-hero">
+  <div class="profile-card">
+    <img src="/images/profile.JPG" alt="Profile picture" class="profile-avatar" />
+    <div>
+      <h1>{{ fullName }}</h1>
+      <p class="subtitle">{{ role }} • Matric: {{ matricNo }}</p>
+      <p class="bio">{{ summary }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="page-section grid-two">
+  <div class="card">
+    <h2>Projects & Research Highlights</h2>
+    <ul>
+      @for (item of highlights; track item) {
+      <li>{{ item }}</li>
+      }
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Education & Skills</h2>
+    <h3>Education</h3>
+    <ul>
+      @for (edu of education; track edu.institution) {
+      <li><strong>{{ edu.institution }}</strong> — {{ edu.detail }}</li>
+      }
+    </ul>
+
+    <h3>Technical & Linguistic Tools</h3>
+    <div class="tag-list">
+      @for (skill of skills; track skill) {
+      <span class="tag">{{ skill }}</span>
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,15 @@
+<section class="page-section">
+  <div class="card">
+    <h1>Hobbies & Interests</h1>
+    <p class="subtitle">A glimpse into what keeps me balanced outside coursework and coding.</p>
+
+    <div class="hobby-grid">
+      @for (hobby of hobbies; track hobby.title) {
+      <article class="hobby-item">
+        <h3>{{ hobby.title }}</h3>
+        <p>{{ hobby.desc }}</p>
+      </article>
+      }
+    </div>
+  </div>
+</section>
